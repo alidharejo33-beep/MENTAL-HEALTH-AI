@@ -1,0 +1,6 @@
+{
+  "name": "MindCare AI",
+  "description": "Full-screen web dashboard platform for AI mental health support, E2E encrypted facial mood analysis, and evidence-based CBT knowledge base.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
